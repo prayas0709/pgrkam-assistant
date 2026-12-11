@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistant · Punjab jobs (sample data)</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="banner"><div class="wrap"><b>Not affiliated with PGRKAM or the Government of Punjab.</b>
+  Sample data written for this demo. Nothing here is an official notification.</div></div>
+
+<header class="top"><div class="wrap brand">
+  <h1>Punjab jobs assistant</h1>
+  <span class="tag">answers with citations</span>
+</div></header>
+
+<main class="wrap">
+  <div class="shell">
+    <aside class="side">
+      <div class="who" id="who"><b>…</b><span id="who-kind"></span></div>
+      <nav>
+        <a href="/app">New question</a>
+        <a href="/" id="signin-link" hidden>Sign in to keep history</a>
+        <a href="/admin" id="admin-link" hidden>Usage</a>
+        <button id="logout" type="button">Sign out</button>
+      </nav>
+      <p class="sub" style="margin:16px 0 0;font-size:12.5px;color:var(--muted)">
+        Guest sessions last three hours. History is stored against the session.</p>
+    </aside>
+
+    <section class="chat">
+      <div class="head">
+        <h3>Ask about a post or a rule</h3>
+        <span class="note" id="count">0 questions</span>
+      </div>
+      <div class="log" id="log" aria-live="polite"></div>
+      <form class="composer" id="composer">
+        <input id="message" placeholder="e.g. what can I apply for with 12th pass?" required maxlength="1000">
+        <button class="btn" type="submit">Ask</button>
+      </form>
+    </section>
+  </div>
+
+  <div class="chips" id="samples"></div>
+</main>
+
+<footer class="wrap foot">Sample project. No real applications are accepted here.</footer>
+<script src="/static/chat.js"></script>
+</body>
+</html>

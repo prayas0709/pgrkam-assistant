@@ -1,0 +1,175 @@
+{
+  "note": "Sample data written for this demo. Not scraped from pgrkam.com and not an official feed.",
+  "listings": [
+    {
+      "id": "L1",
+      "kind": "listing",
+      "title": "Constable, District Police Cadre",
+      "department": "Punjab Police",
+      "qualification": "12th",
+      "age": "18-28",
+      "vacancies": 1746,
+      "last_date": "2027-01-20",
+      "text": "Constable recruitment in the District Police Cadre. Qualification: 12th pass from a recognised board. Age 18 to 28 years. 1746 vacancies. Physical standards apply: height 5 feet 7 inches for men, 5 feet 2 inches for women. Last date to apply 20 January 2027."
+    },
+    {
+      "id": "L2",
+      "kind": "listing",
+      "title": "Patwari, Revenue Department",
+      "department": "Revenue Department",
+      "qualification": "graduate",
+      "age": "18-37",
+      "vacancies": 320,
+      "last_date": "2027-01-05",
+      "text": "Patwari posts in the Revenue Department. Qualification: bachelor degree in any stream. Age 18 to 37 years. 320 vacancies. Punjabi pass at matriculation level is required. Last date 5 January 2027."
+    },
+    {
+      "id": "L3",
+      "kind": "listing",
+      "title": "Junior Engineer (Civil)",
+      "department": "Public Works Department",
+      "qualification": "diploma",
+      "age": "18-37",
+      "vacancies": 210,
+      "last_date": "2026-12-28",
+      "text": "Junior Engineer Civil in the Public Works Department. Qualification: diploma in civil engineering or B.Tech civil. Age 18 to 37 years. 210 vacancies. Last date 28 December 2026."
+    },
+    {
+      "id": "L4",
+      "kind": "listing",
+      "title": "Staff Nurse",
+      "department": "Health and Family Welfare",
+      "qualification": "B.Sc Nursing",
+      "age": "18-37",
+      "vacancies": 540,
+      "last_date": "2027-01-12",
+      "text": "Staff Nurse in the Health and Family Welfare Department. Qualification: B.Sc Nursing and registration with the Punjab Nursing Council. Age 18 to 37 years. 540 vacancies. Last date 12 January 2027."
+    },
+    {
+      "id": "L5",
+      "kind": "listing",
+      "title": "Clerk (Accounts), Treasury",
+      "department": "Finance Department",
+      "qualification": "graduate",
+      "age": "18-37",
+      "vacancies": 180,
+      "last_date": "2027-01-18",
+      "text": "Clerk Accounts in the Treasury. Qualification: bachelor degree in commerce preferred, plus a computer certificate. Age 18 to 37 years. 180 vacancies. Last date 18 January 2027."
+    },
+    {
+      "id": "L6",
+      "kind": "listing",
+      "title": "Agriculture Development Officer",
+      "department": "Agriculture Department",
+      "qualification": "B.Sc Agriculture",
+      "age": "18-37",
+      "vacancies": 96,
+      "last_date": "2027-02-02",
+      "text": "Agriculture Development Officer. Qualification: B.Sc Agriculture from a recognised university. Age 18 to 37 years. 96 vacancies. Last date 2 February 2027."
+    },
+    {
+      "id": "L7",
+      "kind": "listing",
+      "title": "Sub Inspector, Punjab Police",
+      "department": "Punjab Police",
+      "qualification": "graduate",
+      "age": "21-28",
+      "vacancies": 288,
+      "last_date": "2027-01-25",
+      "text": "Sub Inspector in Punjab Police. Qualification: bachelor degree. Age 21 to 28 years. 288 vacancies. Physical measurement and endurance test apply. Last date 25 January 2027."
+    },
+    {
+      "id": "L8",
+      "kind": "listing",
+      "title": "Anganwadi Supervisor",
+      "department": "Social Security and Women and Child Development",
+      "qualification": "12th",
+      "age": "18-37",
+      "vacancies": 132,
+      "last_date": "2027-01-08",
+      "text": "Anganwadi Supervisor. Qualification: 12th pass with a diploma in child development preferred. Age 18 to 37 years. 132 vacancies. Last date 8 January 2027."
+    },
+    {
+      "id": "L9",
+      "kind": "listing",
+      "title": "Junior Draftsman",
+      "department": "Rural Development and Panchayats",
+      "qualification": "ITI",
+      "age": "18-37",
+      "vacancies": 64,
+      "last_date": "2027-01-15",
+      "text": "Junior Draftsman. Qualification: ITI certificate in drafting. Age 18 to 37 years. 64 vacancies. Last date 15 January 2027."
+    },
+    {
+      "id": "L10",
+      "kind": "listing",
+      "title": "Assistant Professor, Government College",
+      "department": "Higher Education",
+      "qualification": "post graduate",
+      "age": "no upper limit",
+      "vacancies": 75,
+      "last_date": "2027-02-10",
+      "text": "Assistant Professor in a Government College. Qualification: post graduate degree with NET or PhD as per UGC norms. No upper age limit. 75 vacancies. Last date 10 February 2027."
+    },
+    {
+      "id": "L11",
+      "kind": "listing",
+      "title": "Safai Karamchari",
+      "department": "Local Government",
+      "qualification": "8th",
+      "age": "18-37",
+      "vacancies": 410,
+      "last_date": "2027-01-06",
+      "text": "Safai Karamchari in municipal bodies. Qualification: 8th pass. Age 18 to 37 years. 410 vacancies. Last date 6 January 2027."
+    },
+    {
+      "id": "L12",
+      "kind": "listing",
+      "title": "Ward Attendant",
+      "department": "Health and Family Welfare",
+      "qualification": "10th",
+      "age": "18-37",
+      "vacancies": 260,
+      "last_date": "2027-01-22",
+      "text": "Ward Attendant in government hospitals. Qualification: 10th pass. Age 18 to 37 years. 260 vacancies. Last date 22 January 2027."
+    }
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "kind": "rule",
+      "title": "Age relaxation",
+      "text": "Age relaxation: Scheduled Caste and Backward Class candidates get 5 years, persons with disability get 10 years, and ex-servicemen get relaxation as per Punjab government instructions. Relaxation applies to the upper age limit only."
+    },
+    {
+      "id": "R2",
+      "kind": "rule",
+      "title": "Domicile requirement",
+      "text": "Domicile: a Punjab domicile certificate is required to claim reserved category benefit. Candidates without Punjab domicile may apply against general category posts if they meet the qualification."
+    },
+    {
+      "id": "R3",
+      "kind": "rule",
+      "title": "Application fee",
+      "text": "Application fee: 1000 rupees for general category, 500 rupees for Scheduled Caste and Backward Class, and exempt for persons with disability and ex-servicemen. The fee is paid online at the time of application."
+    },
+    {
+      "id": "R4",
+      "kind": "rule",
+      "title": "How to apply",
+      "text": "Applications are accepted online only through the official recruitment portal. Offline forms and postal applications are not accepted for any post listed here."
+    },
+    {
+      "id": "R5",
+      "kind": "rule",
+      "title": "Physical standards for police posts",
+      "text": "Physical standards for police posts: minimum height 5 feet 7 inches for men and 5 feet 2 inches for women, with a chest measurement of 33 inches plus expansion for men. An endurance run is part of the selection."
+    },
+    {
+      "id": "R6",
+      "kind": "rule",
+      "title": "Punjabi language requirement",
+      "text": "Punjabi requirement: candidates must have passed Punjabi at matriculation level for posts where the Punjab Official Language Act applies, including Patwari and most clerical posts. A separate Punjabi qualifying test may be conducted."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Punjab government jobs assistant (sample data)</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="banner"><div class="wrap"><b>Not affiliated with PGRKAM or the Government of Punjab.</b>
+  Every listing and rule here is sample data written for this demo, not an official feed.</div></div>
+
+<header class="top"><div class="wrap brand">
+  <h1>Punjab jobs assistant</h1>
+  <span class="tag">answers with citations, refuses when the sample data does not cover the question</span>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h2>Ask about a government post, get the listing it came from.</h2>
+      <p class="lede">A small retrieval assistant over a sample dataset of Punjab government job
+        listings and eligibility rules. It cites the listing or rule behind every answer, and says so
+        when the dataset does not cover what you asked.</p>
+      <ul class="points">
+        <li><span class="dot"></span><span>Citations on every answer: each reply names the listing id it used.</span></li>
+        <li><span class="dot"></span><span>Refusals instead of guesses: pay, syllabus, results and cut-offs are not in this dataset.</span></li>
+        <li><span class="dot"></span><span>Guest mode opens the assistant in one click, no account needed.</span></li>
+      </ul>
+      <div class="chips" id="corpus-chips"></div>
+    </div>
+
+    <div class="card">
+      <div class="tabs" role="tablist">
+        <button id="tab-login" class="on" type="button">Sign in</button>
+        <button id="tab-signup" type="button">Create account</button>
+      </div>
+      <form id="auth-form" autocomplete="on">
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required minlength="8"
+                 placeholder="at least 8 characters">
+        </div>
+        <button class="btn" id="submit" type="submit">Sign in</button>
+        <p class="msg-error" id="auth-error" role="alert"></p>
+      </form>
+      <div class="divider">or</div>
+      <button class="btn ghost" id="guest" type="button">Continue as guest</button>
+      <p class="sub" style="margin:12px 0 0">Guests get a three hour session and no saved account.
+        History still works while the session lasts.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="wrap foot">Sample project. No real applications are accepted here.</footer>
+<script src="/static/auth.js"></script>
+</body>
+</html>
